@@ -17,9 +17,6 @@
   "references": {},
   "agent": {},
   "command": {},
-  "provider": {},
-  "disabled_providers": [],
-  "enabled_providers": [],
   "mcp": {},
   "plugin": [],
   "permission": {

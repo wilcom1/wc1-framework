@@ -77,6 +77,8 @@ El archivo `opencode.json` define la configuración de opencode. Todas las varia
 - **`provider`** — Configuración de proveedores (API keys, baseURL, modelos, timeouts).
 - **`disabled_providers`** — Proveedores que se deshabilitan de los que se cargan automáticamente.
 - **`enabled_providers`** — Si se define, SOLO estos proveedores se habilitan; el resto se ignora.
+
+> **Nota:** Estas tres variables (`provider`, `disabled_providers`, `enabled_providers`) **no se incluyen** en los archivos `opencode.json` del proyecto. Esto permite que opencode utilice el modelo por defecto de opencode y sus proveedores integrados. Si necesitas una configuración específica, agrégalas manualmente en el `opencode.json` de tu proyecto.
 - **`mcp`** — Servidores MCP (Model Context Protocol), locales o remotos.
 - **`plugin`** — Plugins a cargar: nombre npm, `@paquete@version`, ruta local o `[nombre, opciones]`.
 - **`permission`** — Reglas de permisos por herramienta: `allow`, `ask` o `deny`.
