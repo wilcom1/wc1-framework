@@ -1,0 +1,14 @@
+{
+  "name": "@monorepo/core",
+  "version": "1.0.0",
+  "description": "Paquete principal del monorepo",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo \"Build core\"",
+    "test": "echo \"Test core\"",
+    "lint": "echo \"Lint core\"",
+    "clean": "echo \"Clean core\""
+  },
+  "keywords": ["monorepo", "core"],
+  "license": "MIT"
+}
