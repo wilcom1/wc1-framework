@@ -22,3 +22,6 @@
 - Use conventional commits
 - Create feature branches
 - Submit pull requests for review
+
+## Command Authorization
+- Cada vez que solicites autorización para la ejecución de un comando debes explicar detalladamente qué hace el comando.

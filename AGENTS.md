@@ -24,3 +24,6 @@
 - Ensure tests pass
 - Add tests for new functionality
 - Update documentation for API changes
+
+## Command Authorization
+- Cada vez que solicites autorización para la ejecución de un comando debes explicar detalladamente qué hace el comando.
